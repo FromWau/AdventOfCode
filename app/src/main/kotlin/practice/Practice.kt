@@ -1,6 +1,6 @@
 package practice
 
-import practice.level.Level5
+import practice.level.Level8
 
 object Practice {
     operator fun invoke() {
@@ -8,6 +8,9 @@ object Practice {
 //        Level2()
 //        Level3()
 //        Level4()
-        Level5()
+//        Level5()
+//        Level6()
+//        Level7()
+        Level8()
     }
 }
